@@ -419,12 +419,12 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                           showDialog(
                             context: context,
                             barrierDismissible: false,
-                            builder: (context) => Dialog(
-                              insetPadding: const EdgeInsets.symmetric(
+                            builder: (context) => const Dialog(
+                              insetPadding: EdgeInsets.symmetric(
                                   vertical: 16.0, horizontal: 32.0),
                               child: Column(
                                 mainAxisSize: MainAxisSize.min,
-                                children: const [
+                                children: [
                                   Padding(
                                     padding: EdgeInsets.only(top: 16.0),
                                     child: CircularProgressIndicator(),

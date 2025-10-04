@@ -28,9 +28,9 @@ class HomeScreenProvider extends ChangeNotifier {
         .then((snapshot) {
       if (snapshot.docs.isNotEmpty) {
         _news ??= [];
-        snapshot.docs.forEach((element) {
+        for (var element in snapshot.docs) {
           _news!.add(News.fromJson(element.data()));
-        });
+        }
         notifyListeners();
       }
     });

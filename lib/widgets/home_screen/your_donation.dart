@@ -23,10 +23,10 @@ class YourDonation extends StatelessWidget {
           color: Colors.red.withOpacity(0.7),
           borderRadius: const BorderRadius.all(Radius.circular(12.0)),
         ),
-        child: Column(
+        child: const Column(
           mainAxisAlignment: MainAxisAlignment.center,
           mainAxisSize: MainAxisSize.max,
-          children: const [
+          children: [
             Text(
               "You have donated",
               style: TextStyle(

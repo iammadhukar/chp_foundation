@@ -35,9 +35,9 @@ class DonationProvider extends ChangeNotifier {
         .then((snapshot) {
       _donatedItems = [];
       if (snapshot.docs.isNotEmpty) {
-        snapshot.docs.forEach((element) {
+        for (var element in snapshot.docs) {
           _donatedItems!.add(Donate.fromJson(element.data()));
-        });
+        }
       }
       notifyListeners();
     });

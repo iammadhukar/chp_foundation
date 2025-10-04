@@ -391,7 +391,7 @@ class _DonationscreenState extends State<Donationscreen> {
                                       onPressed: () {
                                         Navigator.of(context).pop();
                                       },
-                                      child: Text("OK"))
+                                      child: const Text("OK"))
                                 ],
                               ),
                             );
@@ -414,12 +414,12 @@ class _DonationscreenState extends State<Donationscreen> {
                     showDialog(
                       context: context,
                       barrierDismissible: false,
-                      builder: (context) => Dialog(
+                      builder: (context) => const Dialog(
                         child: Padding(
-                          padding: const EdgeInsets.all(16.0),
+                          padding: EdgeInsets.all(16.0),
                           child: Column(
                             mainAxisSize: MainAxisSize.min,
-                            children: const [
+                            children: [
                               CircularProgressIndicator(),
                               SizedBox(
                                 height: 8.0,

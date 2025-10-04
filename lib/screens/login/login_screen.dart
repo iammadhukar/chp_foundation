@@ -22,10 +22,10 @@ class _LoginScreenState extends State<LoginScreen> {
           if (state is LoginLoading) {
             showDialog(
               context: context,
-              builder: (context) => AlertDialog(
+              builder: (context) => const AlertDialog(
                 content: Column(
                   mainAxisSize: MainAxisSize.min,
-                  children: const [
+                  children: [
                     CircularProgressIndicator(),
                     Text("Please wait...")
                   ],

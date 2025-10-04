@@ -113,10 +113,10 @@ class _HomeScreenState extends State<HomeScreen> {
           ],
         ),
       ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.only(bottom: 16.0),
+      body: const SingleChildScrollView(
+        padding: EdgeInsets.only(bottom: 16.0),
         child: Column(
-          children: const [
+          children: [
             SizedBox(
               height: 16.0,
             ),

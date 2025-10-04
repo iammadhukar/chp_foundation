@@ -26,7 +26,7 @@ class ProfileScreen extends StatelessWidget {
           if (userDetail != null) {
             return Container(
               width: double.infinity,
-              padding: EdgeInsets.all(16.0),
+              padding: const EdgeInsets.all(16.0),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
